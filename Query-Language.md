@@ -2,7 +2,7 @@ SpinoDB has a query language for matching documents. Spino queries are used excl
 
 ### Query Language
 
-Spino queries have a similar format and appearance to JSON itself, though this similarity is superficial. The left hand side is not enclosed in quotes, thus it isn't properly formatted JSON. You must build a string to create the query.
+Spino queries have a similar format and appearance to JSON, though this similarity is superficial. The left hand side is not enclosed in quotes, thus it isn't properly formatted JSON. You must build a string to create the query.
 
 $eq - Equality operator will return documents if a field matches a value. 
 
